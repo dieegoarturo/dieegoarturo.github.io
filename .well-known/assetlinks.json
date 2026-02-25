@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.yoruteo_byDiego",
+    "sha256_cert_fingerprints": [
+      "2D:27:92:2C:22:F6:E4:30:CB:7E:36:2E:F7:4F:8E:3A:DC:75:71:57:96:7D:08:D2:73:E6:50:3D:37:D8:13:87"
+    ]
+  }
+}]
